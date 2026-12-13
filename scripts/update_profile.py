@@ -12,12 +12,12 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "zevarix"
 PROJECTS = (
-    ("retro-fetcher", "Retro Fetcher", "Find and verify missing files", "in retro game collections.", "RUST / DESKTOP + CLI", "01"),
-    ("arcade-builders", "Arcade Builders", "Design measured arcade", "controller layouts.", "TYPESCRIPT / DESIGN", "02"),
-    ("pantheon-local-tools", "Pantheon Local Tools", "Repeatable Pantheon workflows", "with DDEV and Lando.", "CLI / DEVELOPER TOOLS", "03"),
-    ("themes", "Zevarix Themes", "Explore and share open", "interface color palettes.", "UI / DESIGN SYSTEMS", "04"),
-    ("rust-coding-standards", "Rust Coding Standards", "Practical standards for correct,", "maintainable Rust software.", "RUST / ENGINEERING", "05"),
-    ("skills", "Zevarix Skills", "Reusable workflows for", "software engineering agents.", "AI / ENGINEERING", "06"),
+    ("retro-fetcher", "Retro Fetcher", "Find and verify missing files", "in retro game collections.", "RUST / DESKTOP + CLI"),
+    ("arcade-builders", "Arcade Builders", "Design measured arcade", "controller layouts.", "TYPESCRIPT / DESIGN"),
+    ("pantheon-local-tools", "Pantheon Local Tools", "Repeatable Pantheon workflows", "with DDEV and Lando.", "CLI / DEVELOPER TOOLS"),
+    ("themes", "Zevarix Themes", "Explore and share open", "interface color palettes.", "UI / DESIGN SYSTEMS"),
+    ("rust-coding-standards", "Rust Coding Standards", "Practical standards for correct,", "maintainable Rust software.", "RUST / ENGINEERING"),
+    ("skills", "Zevarix Skills", "Reusable workflows for", "software engineering agents.", "AI / ENGINEERING"),
 )
 PALETTES = {
     "dark": dict(bg="#101620", panel="#17212f", border="#35465a", text="#f1f5fa", muted="#a6b7c9", accent="#76d5d2", amber="#f0b978", dim="#26394b", grid="#253445"),
@@ -52,41 +52,60 @@ def svg(w, h, title, content):
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>{escape(title)}</title>{content}</svg>\n'
 
 
+# Original, compact line icons drawn for the featured project cards.
+PROJECT_ICONS = {
+    "retro-fetcher": '<path d="M6 7h12a4 4 0 0 1 4 4l1 5a2 2 0 0 1-3 2l-4-3H8l-4 3a2 2 0 0 1-3-2l1-5a4 4 0 0 1 4-4Z"/><path d="M7 9v6M4 12h6M16 10h.01M19 13h.01"/>',
+    "arcade-builders": '<path d="M12 9v7M8 16h8M4 16h16l2 3v2H2v-2l2-3Z"/><circle cx="12" cy="5" r="4"/><path d="M17 19h2"/>',
+    "pantheon-local-tools": '<rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 4 3-4 3M13 15h5"/>',
+    "themes": '<path d="M12 2a10 10 0 0 0 0 20h1a2 2 0 0 0 1-4c-.9-.7-.3-2 1-2h3a4 4 0 0 0 4-4A10 10 0 0 0 12 2Z"/><circle cx="6.5" cy="10" r="1"/><circle cx="10" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="19" cy="10" r="1"/>',
+    "rust-coding-standards": '<path d="M12 2 21 6v6c0 5-4 8-9 10-5-2-9-5-9-10V6l9-4Z"/><path d="m8 12 3 3 5-6"/>',
+    "skills": '<rect x="2" y="2" width="7" height="6" rx="1.5"/><rect x="15" y="16" width="7" height="6" rx="1.5"/><rect x="15" y="2" width="7" height="6" rx="1.5"/><path d="M9 5h6M5.5 8v7a4 4 0 0 0 4 4H15"/>',
+}
+
+
+def project_icon(slug, color):
+    return (
+        f'<g transform="translate(19 17)" fill="none" stroke="{color}" '
+        'stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">'
+        f'{PROJECT_ICONS[slug]}</g>'
+    )
+
+
 def header(p):
-    parts = [rect(1, 1, 878, 208, p["bg"], p["border"], 14)]
-    for x in range(600, 860, 20):
-        for y in range(20, 190, 20):
-            parts.append(rect(x, y, 2, 2, p["grid"]))
-    parts += [
+    parts = [
+        rect(1, 1, 878, 188, p["bg"], p["border"], 14),
+        rect(24, 26, 5, 138, p["accent"], radius=2),
         '<style>.signal{animation:pulse 3s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}</style>',
-        rect(24, 27, 5, 154, p["accent"], radius=2),
-        t(47, 43, "ZEVARIX  /  ENGINEERING", p["accent"], 13, 700, True),
-        t(45, 97, "Peder Klockmann", p["text"], 43, 750),
-        t(48, 132, "Application Developer & Open-Source Builder", p["muted"], 19, 500),
-        t(48, 171, "BUILD  /  REFINE  /  SHIP", p["accent"], 12, 600, True),
-        rect(655, 34, 185, 143, p["panel"], p["border"], 9),
-        t(672, 54, "ENGINEERING", p["muted"], 10, 600, True),
-        f'<circle class="signal" cx="822" cy="50" r="4" fill="{p["accent"]}"/>',
-        f'<path d="M677 73 H729 V96 H774 V73 H816 M677 135 H729 V112 H774 V135 H816" fill="none" stroke="{p["accent"]}" stroke-width="1.7"/>',
-        rect(729, 87, 45, 34, p["bg"], p["accent"], 4),
-        t(751, 109, "Z", p["accent"], 19, 700, True, "middle"),
-        t(672, 162, "LOCAL FIRST  /  OPEN SOURCE", p["muted"], 9, 600, True),
     ]
-    return svg(880, 210, "Peder Klockmann — Application Developer and Open-Source Builder", "".join(parts))
+    # A quiet pixel texture, rather than a second panel competing with the name.
+    for x in range(715, 866, 16):
+        for y in range(18, 177, 16):
+            opacity = round((x - 690) / 250, 2)
+            parts.append(f'<rect x="{x}" y="{y}" width="2" height="2" fill="{p["muted"]}" opacity="{opacity}"/>')
+    parts += [
+        f'<circle class="signal" cx="51" cy="39" r="3" fill="{p["accent"]}"/>',
+        t(62, 43, "ZEVARIX  /  ENGINEERING", p["accent"], 13, 700, True),
+        t(45, 95, "Peder Klockmann", p["text"], 46, 750),
+        t(48, 128, "Application Developer & Open-Source Builder", p["muted"], 21, 500),
+        t(48, 163, "BUILD  /  REFINE  /  SHIP", p["accent"], 12, 600, True),
+    ]
+    return svg(880, 190, "Peder Klockmann — Application Developer and Open-Source Builder", "".join(parts))
 
 
 def project_card(p, project, repo):
-    slug, name, first, second, category, index = project
+    slug, name, first, second, category = project
+    stars = repo["stargazers_count"]
+    star_label = f"{stars} star" if stars == 1 else f"{stars} stars"
     parts = [
         rect(1, 1, 428, 143, p["panel"], p["border"], 10),
-        rect(14, 15, 32, 25, p["dim"], radius=5),
-        t(30, 32, index, p["accent"], 12, 700, True, "middle"),
-        t(58, 33, name, p["text"], 21, 700),
+        rect(14, 12, 34, 34, p["dim"], radius=7),
+        project_icon(slug, p["accent"]),
+        t(58, 36, name, p["text"], 21, 700),
         t(16, 65, first, p["muted"], 16),
         t(16, 86, second, p["muted"], 16),
         f'<path d="M16 103H414" stroke="{p["border"]}"/>',
         t(16, 125, category, p["accent"], 11, 700, True),
-        t(414, 125, f'{repo["stargazers_count"]} stars', p["muted"], 12, 500, True, "end"),
+        t(414, 125, star_label, p["muted"], 12, 500, True, "end"),
     ]
     return svg(430, 145, f"{name}: {first} {second}", "".join(parts))
 

@@ -9,3 +9,5 @@ This is the GitHub profile repository for Peder Klockmann (zevarix).
 - Do not expose private repositories, infrastructure, private activity, secrets, or internal metrics.
 - The chart uses GitHub's public events feed (which is bounded and incomplete), not the contribution calendar. A stable release is included only when GitHub returns a published, non-prerelease release.
 - Static artwork and project cards are stored in this repository, including light and dark variants.
+
+- Technology badges are static, locally hosted SVGs. See assets/badges/README.md for pinned Devicon attribution and the MIT license.

@@ -48,10 +48,19 @@ Also building [Retro Gateway](https://github.com/zevarix/retro-gateway), the umb
 
 ## Technical toolbox
 
-| Application development | Systems & automation | Quality & design |
-| --- | --- | --- |
-| PHP · Drupal · TypeScript · JavaScript | Rust · Python · Bash · SQL | Playwright · PHPUnit · CI/CD |
-| C# · Java | Git · Linux · Docker | Design systems · Accessibility |
+**Languages**
+
+![PHP](assets/badges/php.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![Rust](assets/badges/rust.svg) ![Python](assets/badges/python.svg) ![C#](assets/badges/csharp.svg) ![Java](assets/badges/java.svg) ![Bash](assets/badges/bash.svg) ![SQL](assets/badges/sql.svg)
+
+**Platforms & tooling**
+
+![Drupal](assets/badges/drupal.svg) ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg)
+
+**Testing & automation**
+
+![Playwright](assets/badges/playwright.svg) ![PHPUnit](assets/badges/phpunit.svg) ![GitHub Actions](assets/badges/githubactions.svg)
+
+Design systems · Accessibility
 
 ## Engineering philosophy
 
