@@ -9,7 +9,7 @@ At Maricopa Community Colleges, I develop and maintain shared Drupal-based web f
 
 Beyond my professional work, I build open-source software, native Rust applications, developer tools, design systems, and AI-assisted engineering workflows.
 
-[**Portfolio**](https://pederklockmann.com/) · [LinkedIn](https://www.linkedin.com/in/peder-klockmann) · [Developer Journal](https://www.pederklockmann.com/journal) · [Tutorials](https://www.pederklockmann.com/tutorials) · [Zevarix](https://zevarix.com/) · [Repositories](https://github.com/zevarix?tab=repositories) · [Sponsor](https://github.com/sponsors/zevarix)
+[**Portfolio**](https://pederklockmann.com/) · [LinkedIn](https://www.linkedin.com/in/peder-klockmann) · [Drupal.org](https://www.drupal.org/u/zevarix) · [Developer Journal](https://www.pederklockmann.com/journal) · [Tutorials](https://www.pederklockmann.com/tutorials) · [Zevarix](https://zevarix.com/) · [Repositories](https://github.com/zevarix?tab=repositories) · [Sponsor](https://github.com/sponsors/zevarix)
 
 ## Selected projects
 
@@ -52,7 +52,7 @@ Also building [Retro Gateway](https://github.com/zevarix/retro-gateway), the umb
 
 **Languages**
 
-![PHP](assets/badges/php.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![Rust](assets/badges/rust.svg) ![Python](assets/badges/python.svg) ![C#](assets/badges/csharp.svg) ![Java](assets/badges/java.svg) ![Bash](assets/badges/bash.svg) ![SQL](assets/badges/sql.svg)
+![PHP](assets/badges/php.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![Rust](assets/badges/rust.svg) ![Python](assets/badges/python.svg) ![C#](assets/badges/csharp.svg) ![Visual Basic](assets/badges/visualbasic.svg) ![VBScript](assets/badges/vbscript.svg) ![Java](assets/badges/java.svg) ![Bash](assets/badges/bash.svg) ![SQL](assets/badges/sql.svg)
 
 **Web & Drupal**
 
