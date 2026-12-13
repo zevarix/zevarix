@@ -1,0 +1,84 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Peder Klockmann — Application Developer and Open-Source Builder" src="assets/header-light.svg" width="100%">
+</picture>
+
+I build useful software, developer tools, and better ways to engineer systems.
+
+My professional work centers on application development and the Drupal ecosystem. My independent projects explore Rust, native desktop applications, TypeScript, design systems, and AI-assisted engineering.
+
+[**Portfolio**](https://pederklockmann.com/) · [Zevarix](https://zevarix.com/) · [All repositories](https://github.com/zevarix?tab=repositories) · [Sponsor](https://github.com/sponsors/zevarix)
+
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zevarix/retro-fetcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/retro-fetcher-dark.svg"><img src="assets/projects/retro-fetcher-light.svg" alt="Retro Fetcher — retro collection tooling" width="100%"></picture></a>
+      <a href="https://retrofetcher.com/">Website</a> · <a href="https://github.com/zevarix/retro-fetcher">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zevarix/arcade-builders"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/arcade-builders-dark.svg"><img src="assets/projects/arcade-builders-light.svg" alt="Arcade Builders — measured arcade controller design" width="100%"></picture></a>
+      <a href="https://zevarix.github.io/arcade-builders/">Studio</a> · <a href="https://github.com/zevarix/arcade-builders">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/zevarix/pantheon-local-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/pantheon-local-tools-dark.svg"><img src="assets/projects/pantheon-local-tools-light.svg" alt="Pantheon Local Tools — repeatable local development workflows" width="100%"></picture></a>
+      <a href="https://zevarix.github.io/pantheon-local-tools/">Website</a> · <a href="https://github.com/zevarix/pantheon-local-tools">Source</a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/zevarix/themes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/themes-dark.svg"><img src="assets/projects/themes-light.svg" alt="Zevarix Themes — open interface palettes" width="100%"></picture></a>
+      <a href="https://zevarix.github.io/themes/">Explore</a> · <a href="https://github.com/zevarix/themes">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/zevarix/rust-coding-standards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/rust-coding-standards-dark.svg"><img src="assets/projects/rust-coding-standards-light.svg" alt="Rust Coding Standards — practical Rust engineering guidance" width="100%"></picture></a>
+      <a href="https://rcs.zevarix.com/">Rulebook</a> · <a href="https://github.com/zevarix/rust-coding-standards">Source</a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/zevarix/skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/skills-dark.svg"><img src="assets/projects/skills-light.svg" alt="Zevarix Skills — reusable coding-agent workflows" width="100%"></picture></a>
+      <a href="https://skills.sh/zevarix/skills">Skills</a> · <a href="https://github.com/zevarix/skills">Source</a>
+    </td>
+  </tr>
+</table>
+
+Also building [Retro Gateway](https://github.com/zevarix/retro-gateway), the umbrella site for the Retro collection ecosystem.
+
+## Technical toolbox
+
+| Application development | Systems & automation | Quality & design |
+| --- | --- | --- |
+| PHP · Drupal · TypeScript · JavaScript | Rust · Python · Bash · SQL | Playwright · PHPUnit · CI/CD |
+| C# · Java | Git · Linux · Docker | Design systems · Accessibility |
+
+## Engineering philosophy
+
+**As simple as possible, as complex as necessary.**
+
+Correctness, maintainability, performance, and meaningful testing. I care about building software that solves real problems, is straightforward to operate, and is worth maintaining.
+
+## Engineering activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="Recent public GitHub activity over 30 UTC days and featured repository statistics" src="assets/activity-light.svg" width="100%">
+</picture>
+
+<!-- profile:generated:start -->
+
+**6 featured projects** · **7 combined stars** · **300 public events in the 30-day feed window**
+
+### Recent stable releases
+
+- **Zevarix Themes** — [v1.1.0](https://github.com/zevarix/themes/releases/tag/v1.1.0) · 2026-12-06
+- **Pantheon Local Tools** — [v0.2.5](https://github.com/zevarix/pantheon-local-tools/releases/tag/v0.2.5) · 2026-11-17
+
+GitHub returned its 300-event feed limit; coverage before 2026-12-09 is unavailable and that day may be partial.
+
+Last refreshed: 2026-12-13 (UTC).
+
+<!-- profile:generated:end -->
+
+<sub>Updated daily using public GitHub data. The activity chart reflects the public event feed, not the complete contribution history.</sub>
