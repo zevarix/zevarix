@@ -31,7 +31,7 @@ Beyond my professional work, I build open-source software, native Rust applicati
     </td>
     <td valign="top">
       <a href="https://github.com/zevarix/themes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/themes-dark.svg"><img src="assets/projects/themes-light.svg" alt="Zevarix Themes — open interface palettes" width="100%"></picture></a>
-      <a href="https://zevarix.github.io/themes/">Explore</a> · <a href="https://github.com/zevarix/themes">Source</a>
+      <a href="https://themes.zevarix.com/">Explore</a> · <a href="https://github.com/zevarix/themes">Source</a>
     </td>
   </tr>
   <tr>
