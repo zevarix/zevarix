@@ -9,7 +9,7 @@ readme = (root / "README.md").read_text(encoding="utf-8")
 references = set(re.findall(r'(?:src|srcset)="(assets/[^"]+\.svg)"', readme))
 assert len(references) == 16, f"Expected 16 theme-aware SVG assets, got {len(references)}"
 badges = set(re.findall(r"\]\((assets/badges/[^)]+\.svg)\)", readme))
-assert len(badges) == 26, f"Expected 26 technology badges, got {len(badges)}"
+assert len(badges) == 33, f"Expected 33 technology badges, got {len(badges)}"
 references |= badges
 assert readme.count("<!-- profile:generated:start -->") == 1
 assert readme.count("<!-- profile:generated:end -->") == 1

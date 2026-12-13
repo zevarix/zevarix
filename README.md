@@ -58,9 +58,19 @@ Also building [Retro Gateway](https://github.com/zevarix/retro-gateway), the umb
 
 ![Drupal](assets/badges/drupal.svg) ![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) ![Twig](assets/badges/twig.svg) ![jQuery](assets/badges/jquery.svg) ![MySQL](assets/badges/mysql.svg) ![Composer](assets/badges/composer.svg) ![Drush](assets/badges/drush.svg)
 
-**Platforms & tooling**
+**Local development & tooling**
 
-![Git](assets/badges/git.svg) ![Bitbucket](assets/badges/bitbucket.svg) ![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg)
+![Git](assets/badges/git.svg) ![Bitbucket](assets/badges/bitbucket.svg) ![Docker](assets/badges/docker.svg) ![Lando](assets/badges/lando.svg) ![DDEV](assets/badges/ddev.svg)
+
+**Hosting & deployment**
+
+![Pantheon](assets/badges/pantheon.svg) ![Hostinger](assets/badges/hostinger.svg)
+
+Previous hosting experience: ![Acquia](assets/badges/acquia.svg) — 2 years (not currently used for professional work).
+
+**Operating systems**
+
+![Linux](assets/badges/linux.svg) ![Windows](assets/badges/windows.svg) ![macOS](assets/badges/macos.svg)
 
 **Testing & automation**
 
