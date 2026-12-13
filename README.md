@@ -64,9 +64,7 @@ Also building [Retro Gateway](https://github.com/zevarix/retro-gateway), the umb
 
 **Hosting & deployment**
 
-![Pantheon](assets/badges/pantheon.svg) ![Hostinger](assets/badges/hostinger.svg)
-
-Previous hosting experience: ![Acquia](assets/badges/acquia.svg) — 2 years (not currently used for professional work).
+![Pantheon](assets/badges/pantheon.svg) ![Hostinger](assets/badges/hostinger.svg) ![Acquia](assets/badges/acquia.svg)
 
 **Operating systems**
 
