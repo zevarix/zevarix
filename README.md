@@ -108,7 +108,7 @@ Correctness, maintainability, performance, and meaningful testing. I care about 
 - **Zevarix Themes** — [v1.1.0](https://github.com/zevarix/themes/releases/tag/v1.1.0) · 2026-12-06
 - **Pantheon Local Tools** — [v0.2.5](https://github.com/zevarix/pantheon-local-tools/releases/tag/v0.2.5) · 2026-11-17
 
-GitHub returned its 300-event feed limit; coverage before 2026-12-09 is unavailable and that day may be partial.
+GitHub returned its 300-event feed limit; coverage before 2026-12-10 is unavailable and that day may be partial.
 
 Last refreshed: 2026-12-13 (UTC).
 
