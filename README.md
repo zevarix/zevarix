@@ -3,11 +3,13 @@
   <img alt="Peder Klockmann — Application Developer and Open-Source Builder" src="assets/header-light.svg" width="100%">
 </picture>
 
-I build useful software, developer tools, and better ways to engineer systems.
+I'm an Application Developer specializing in enterprise Drupal platforms, full-stack web development, and maintainable software architecture.
 
-My professional work centers on application development and the Drupal ecosystem. My independent projects explore Rust, native desktop applications, TypeScript, design systems, and AI-assisted engineering.
+At Maricopa Community Colleges, I develop and maintain shared Drupal-based web frameworks, reusable backend functionality, integrations, and deployment workflows.
 
-[**Portfolio**](https://pederklockmann.com/) · [Zevarix](https://zevarix.com/) · [All repositories](https://github.com/zevarix?tab=repositories) · [Sponsor](https://github.com/sponsors/zevarix)
+Beyond my professional work, I build open-source software, native Rust applications, developer tools, design systems, and AI-assisted engineering workflows.
+
+[**Portfolio**](https://pederklockmann.com/) · [LinkedIn](https://www.linkedin.com/in/peder-klockmann) · [Developer Journal](https://www.pederklockmann.com/journal) · [Tutorials](https://www.pederklockmann.com/tutorials) · [Zevarix](https://zevarix.com/) · [Repositories](https://github.com/zevarix?tab=repositories) · [Sponsor](https://github.com/sponsors/zevarix)
 
 ## Selected projects
 
@@ -52,15 +54,27 @@ Also building [Retro Gateway](https://github.com/zevarix/retro-gateway), the umb
 
 ![PHP](assets/badges/php.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![Rust](assets/badges/rust.svg) ![Python](assets/badges/python.svg) ![C#](assets/badges/csharp.svg) ![Java](assets/badges/java.svg) ![Bash](assets/badges/bash.svg) ![SQL](assets/badges/sql.svg)
 
+**Web & Drupal**
+
+![Drupal](assets/badges/drupal.svg) ![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) ![Twig](assets/badges/twig.svg) ![jQuery](assets/badges/jquery.svg) ![MySQL](assets/badges/mysql.svg) ![Composer](assets/badges/composer.svg) ![Drush](assets/badges/drush.svg)
+
 **Platforms & tooling**
 
-![Drupal](assets/badges/drupal.svg) ![Git](assets/badges/git.svg) ![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg)
+![Git](assets/badges/git.svg) ![Bitbucket](assets/badges/bitbucket.svg) ![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg)
 
 **Testing & automation**
 
 ![Playwright](assets/badges/playwright.svg) ![PHPUnit](assets/badges/phpunit.svg) ![GitHub Actions](assets/badges/githubactions.svg)
 
 Design systems · Accessibility
+
+## Drupal expertise
+
+**Drupal 7–11**
+
+- **Backend development:** Custom modules, services, plugins, Entity API, and Migrate API.
+- **Site building & theming:** Custom themes, Twig templates, preprocess hooks, Views, Paragraphs, and Webforms.
+- **Platform engineering:** Configuration management, integrations, major-version upgrades, security updates, and deployments.
 
 ## Engineering philosophy
 
