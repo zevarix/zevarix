@@ -27,7 +27,7 @@ Beyond my professional work, I build open-source software, native Rust applicati
   <tr>
     <td valign="top">
       <a href="https://github.com/zevarix/pantheon-local-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/pantheon-local-tools-dark.svg"><img src="assets/projects/pantheon-local-tools-light.svg" alt="Pantheon Local Tools — repeatable local development workflows" width="100%"></picture></a>
-      <a href="https://zevarix.github.io/pantheon-local-tools/">Website</a> · <a href="https://github.com/zevarix/pantheon-local-tools">Source</a>
+      <a href="https://plt.zevarix.com/">Website</a> · <a href="https://github.com/zevarix/pantheon-local-tools">Source</a>
     </td>
     <td valign="top">
       <a href="https://github.com/zevarix/themes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/themes-dark.svg"><img src="assets/projects/themes-light.svg" alt="Zevarix Themes — open interface palettes" width="100%"></picture></a>
