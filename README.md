@@ -21,7 +21,7 @@ Beyond my professional work, I build open-source software, native Rust applicati
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/zevarix/arcade-builders"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/arcade-builders-dark.svg"><img src="assets/projects/arcade-builders-light.svg" alt="Arcade Builders — measured arcade controller design" width="100%"></picture></a>
-      <a href="https://zevarix.github.io/arcade-builders/">Studio</a> · <a href="https://github.com/zevarix/arcade-builders">Source</a>
+      <a href="https://arcade.builders/">Studio</a> · <a href="https://github.com/zevarix/arcade-builders">Source</a>
     </td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@ Beyond my professional work, I build open-source software, native Rust applicati
   </tr>
 </table>
 
-Also building [Retro Gateway](https://github.com/zevarix/retro-gateway), the umbrella site for the Retro collection ecosystem.
+Explore [Retro Gateway](https://retrogateway.com/), the umbrella site for the Retro collection ecosystem. [Source](https://github.com/zevarix/retro-gateway).
 
 ## Technical toolbox
 
